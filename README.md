@@ -5,10 +5,6 @@
   <img src="Banner.png" width="100%" alt="Johana Sánchez - Data Analytics & Technology">
 </div>
 
-<p align="center">
-  💻 Estudiante de Ingeniería de Sistemas | Interesada en el Análisis de Datos y la Tecnología.
-</p>
-
 <p align="left">
   Estudiante de Ingeniería de Sistemas con interés en Análisis de Datos, SQL, Python y Business Intelligence.
   Transformando datos en información útil para la toma de decisiones.
